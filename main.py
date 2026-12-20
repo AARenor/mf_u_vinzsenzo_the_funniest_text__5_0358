@@ -11,7 +11,7 @@ def output_dir() -> Path:
     named = os.environ.get("MAKEFUN_OUTPUT_DIR")
     if named:
         return Path(named)
-    return Path("/output")
+    return Path(os.environ.get("OUTPUT_DIR", "/output"))
 
 
 def main() -> None:
